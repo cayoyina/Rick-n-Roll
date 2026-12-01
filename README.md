@@ -7,6 +7,7 @@ A fun rythm and dance game!
 To play, you will need to upload the pose library!
 
 click once you downloaded the pose library to play: https://cayoyina.github.io/Rick-n-Roll/NorbertsCode/
+
 Have fun!
 
 
